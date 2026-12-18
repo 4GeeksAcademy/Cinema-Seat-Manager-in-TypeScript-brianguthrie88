@@ -101,7 +101,9 @@ import { myVar } from "./file2";
 
 ## How do I publish the website?
 
-This boilerplate is compatible with Vercel in one step.
+Deploy this repository to your own Vercel account using the button below. Sign in to Vercel (or create an account), connect GitHub if prompted, and confirm the project import. The deployment will then be owned by the Vercel account you selected.
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2F4GeeksAcademy%2FCinema-Seat-Manager-in-TypeScript-brianguthrie88)
 
 <!-- hide -->
 ## Contributors
